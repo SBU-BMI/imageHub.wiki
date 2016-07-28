@@ -1,0 +1,3 @@
+A great place to start is [https://dev.socrata.com/consumers/getting-started.html](https://dev.socrata.com/consumers/getting-started.html).
+
+... your Q&As here now ... 
