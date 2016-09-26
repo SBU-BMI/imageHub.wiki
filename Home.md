@@ -1,4 +1,7 @@
-<br>[Apoptosis](https://github.com/SBU-BMI/imageHub/wiki/Apoptosis)
+## Dictionary of Features
+
+### Definitions:
+[Apoptosis](https://github.com/SBU-BMI/imageHub/wiki/Apoptosis)
 <br>[Area](https://github.com/SBU-BMI/imageHub/wiki/Area)
 <br>[circularity](https://github.com/SBU-BMI/imageHub/wiki/circularity)
 <br>[Clumped chromatin](https://github.com/SBU-BMI/imageHub/wiki/Clumped-chromatin)
