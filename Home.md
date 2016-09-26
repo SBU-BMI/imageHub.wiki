@@ -1,29 +1,35 @@
-Welcome to the imageHub wiki!
-
-# Q&A
-* [SODA usage](https://github.com/SBU-BMI/imageHub/wiki/Using-SODA). 
-
-# Feature URIs
-
-* https://github.com/SBU-BMI/imageHub/wiki/Area
-* https://github.com/SBU-BMI/imageHub/wiki/EquivalentSphericalPerimeter
-* https://github.com/SBU-BMI/imageHub/wiki/EquivalentSphericalRadius
-* https://github.com/SBU-BMI/imageHub/wiki/Elongation
-* https://github.com/SBU-BMI/imageHub/wiki/FeretDiameter
-* https://github.com/SBU-BMI/imageHub/wiki/EquivalentEllipsoidDiameter1
-* https://github.com/SBU-BMI/imageHub/wiki/Flatness
-* https://github.com/SBU-BMI/imageHub/wiki/MeanR
-* https://github.com/SBU-BMI/imageHub/wiki/MeanG
-* https://github.com/SBU-BMI/imageHub/wiki/NumberOfPixelsOnBorder
-* https://github.com/SBU-BMI/imageHub/wiki/Roundness
-* https://github.com/SBU-BMI/imageHub/wiki/EquivalentEllipsoidDiameter0
-* https://github.com/SBU-BMI/imageHub/wiki/PhysicalSize
-* https://github.com/SBU-BMI/imageHub/wiki/PrincipalMoments1
-* https://github.com/SBU-BMI/imageHub/wiki/Perimeter
-* https://github.com/SBU-BMI/imageHub/wiki/NumberOfPixels
-* https://github.com/SBU-BMI/imageHub/wiki/PrincipalMoments0
-* https://github.com/SBU-BMI/imageHub/wiki/StdB
-* https://github.com/SBU-BMI/imageHub/wiki/MeanB
-* https://github.com/SBU-BMI/imageHub/wiki/StdR
-* https://github.com/SBU-BMI/imageHub/wiki/StdG
-
+<br>[Apoptosis](https://github.com/SBU-BMI/imageHub/wiki/Apoptosis)
+<br>[Area](https://github.com/SBU-BMI/imageHub/wiki/Area)
+<br>[circularity](https://github.com/SBU-BMI/imageHub/wiki/circularity)
+<br>[Clumped chromatin](https://github.com/SBU-BMI/imageHub/wiki/Clumped-chromatin)
+<br>[Elongation](https://github.com/SBU-BMI/imageHub/wiki/Elongation)
+<br>[EquivalentEllipsoidDiameter0](https://github.com/SBU-BMI/imageHub/wiki/EquivalentEllipsoidDiameter0)
+<br>[EquivalentEllipsoidDiameter1](https://github.com/SBU-BMI/imageHub/wiki/EquivalentEllipsoidDiameter1)
+<br>[EquivalentSphericalPerimeter](https://github.com/SBU-BMI/imageHub/wiki/EquivalentSphericalPerimeter)
+<br>[EquivalentSphericalRadius](https://github.com/SBU-BMI/imageHub/wiki/EquivalentSphericalRadius)
+<br>[FeretDiameter](https://github.com/SBU-BMI/imageHub/wiki/FeretDiameter)
+<br>[Flatness](https://github.com/SBU-BMI/imageHub/wiki/Flatness)
+<br>[Gemistocyte](https://github.com/SBU-BMI/imageHub/wiki/Gemistocyte)
+<br>[Grooved](https://github.com/SBU-BMI/imageHub/wiki/Grooved)
+<br>[Hyperchromasia](https://github.com/SBU-BMI/imageHub/wiki/Hyperchromasia)
+<br>[MeanB](https://github.com/SBU-BMI/imageHub/wiki/MeanB)
+<br>[MeanG](https://github.com/SBU-BMI/imageHub/wiki/MeanG)
+<br>[MeanR](https://github.com/SBU-BMI/imageHub/wiki/MeanR)
+<br>[Mitosis](https://github.com/SBU-BMI/imageHub/wiki/Mitosis)
+<br>[Multinucleation](https://github.com/SBU-BMI/imageHub/wiki/Multinucleation)
+<br>[No nucleus](https://github.com/SBU-BMI/imageHub/wiki/No-nucleus)
+<br>[Nucleoli](https://github.com/SBU-BMI/imageHub/wiki/Nucleoli)
+<br>[NumberOfPixels](https://github.com/SBU-BMI/imageHub/wiki/NumberOfPixels)
+<br>[NumberOfPixelsOnBorder](https://github.com/SBU-BMI/imageHub/wiki/NumberOfPixelsOnBorder)
+<br>[Overlapping nuclei](https://github.com/SBU-BMI/imageHub/wiki/Overlapping-nuclei)
+<br>[Perimeter](https://github.com/SBU-BMI/imageHub/wiki/Perimeter)
+<br>[Perinuclear halos](https://github.com/SBU-BMI/imageHub/wiki/Perinuclear-halos)
+<br>[PhysicalSize](https://github.com/SBU-BMI/imageHub/wiki/PhysicalSize)
+<br>[PrincipalMoments0](https://github.com/SBU-BMI/imageHub/wiki/PrincipalMoments0)
+<br>[PrincipalMoments1](https://github.com/SBU-BMI/imageHub/wiki/PrincipalMoments1)
+<br>[Roundness](https://github.com/SBU-BMI/imageHub/wiki/Roundness)
+<br>[Severe anaplasia](https://github.com/SBU-BMI/imageHub/wiki/Severe-anaplasia)
+<br>[StdB](https://github.com/SBU-BMI/imageHub/wiki/StdB)
+<br>[StdG](https://github.com/SBU-BMI/imageHub/wiki/StdG)
+<br>[StdR](https://github.com/SBU-BMI/imageHub/wiki/StdR)
+<br>[Vacuole](https://github.com/SBU-BMI/imageHub/wiki/Vacuole)
