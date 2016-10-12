@@ -2,7 +2,7 @@
 Group 2: Size and shape based features
 
 ### Definition
-NumberOfPixels is computed by counting the pixels in the mask.
+NumberOfPixels is computed by counting the pixels in the polygon.
 
 ### Formula
 
