@@ -1,8 +1,10 @@
+<!--intensity-->
+
 ### Type
-intensity
+Group 1: first order statistic
 
 ### Definition
-mean red
+Mean red; average red color within the polygon.
 
 ### Formula
 

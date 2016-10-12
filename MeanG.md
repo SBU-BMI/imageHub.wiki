@@ -1,8 +1,10 @@
+<!--intensity-->
+
 ### Type
-intensity
+Group 1: first order statistic
 
 ### Definition
-mean green
+Mean green; average green color within the polygon.
 
 ### Formula
 
