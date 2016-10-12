@@ -1,7 +1,10 @@
 <!-- http://stackoverflow.com/questions/23904274/is-there-a-way-to-get-colored-text-in-github-flavored-markdown -->
 
 ## Dictionary of Features
+#### Legend:
 SMALL DIAMOND (&#x1F538;): means not computed (it's patholgist-generated).
+
+DOWN-POINTING TRIANGLE (&#x1F53D;): means not computed (computationally intensive).
 
 ### Definitions:
 [Apoptosis](https://github.com/SBU-BMI/imageHub/wiki/Apoptosis)&#x1F538;
@@ -13,7 +16,7 @@ SMALL DIAMOND (&#x1F538;): means not computed (it's patholgist-generated).
 <br>[EquivalentEllipsoidDiameter1](https://github.com/SBU-BMI/imageHub/wiki/EquivalentEllipsoidDiameter1)
 <br>[EquivalentSphericalPerimeter](https://github.com/SBU-BMI/imageHub/wiki/EquivalentSphericalPerimeter)
 <br>[EquivalentSphericalRadius](https://github.com/SBU-BMI/imageHub/wiki/EquivalentSphericalRadius)
-<br>[FeretDiameter](https://github.com/SBU-BMI/imageHub/wiki/FeretDiameter)
+<br>[FeretDiameter](https://github.com/SBU-BMI/imageHub/wiki/FeretDiameter) &#x1F53D;
 <br>[Flatness](https://github.com/SBU-BMI/imageHub/wiki/Flatness)
 <br>[Gemistocyte](https://github.com/SBU-BMI/imageHub/wiki/Gemistocyte)&#x1F538;
 <br>[Grooved](https://github.com/SBU-BMI/imageHub/wiki/Grooved)&#x1F538;
