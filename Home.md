@@ -6,6 +6,8 @@ SMALL DIAMOND (&#x1F538;): means not computed (it's patholgist-generated).
 
 DOWN-POINTING TRIANGLE (&#x1F53D;): means not computed (computationally intensive).
 
+UP-POINTING TRIANGLE (&#x1F53A;): Informational, only.  Not a feature.
+
 ### Definitions:
 [Apoptosis](https://github.com/SBU-BMI/imageHub/wiki/Apoptosis)&#x1F538;
 <br>[Area](https://github.com/SBU-BMI/imageHub/wiki/Area)
@@ -29,7 +31,7 @@ DOWN-POINTING TRIANGLE (&#x1F53D;): means not computed (computationally intensiv
 <br>[No nucleus](https://github.com/SBU-BMI/imageHub/wiki/No-nucleus)&#x1F538;
 <br>[Nucleoli](https://github.com/SBU-BMI/imageHub/wiki/Nucleoli)&#x1F538;
 <br>[NumberOfPixels](https://github.com/SBU-BMI/imageHub/wiki/NumberOfPixels)
-<br>[NumberOfPixelsOnBorder](https://github.com/SBU-BMI/imageHub/wiki/NumberOfPixelsOnBorder)
+<br>[NumberOfPixelsOnBorder](https://github.com/SBU-BMI/imageHub/wiki/NumberOfPixelsOnBorder) &#x1F53A;
 <br>[Overlapping nuclei](https://github.com/SBU-BMI/imageHub/wiki/Overlapping-nuclei)&#x1F538;
 <br>[Perimeter](https://github.com/SBU-BMI/imageHub/wiki/Perimeter)
 <br>[Perinuclear halos](https://github.com/SBU-BMI/imageHub/wiki/Perinuclear-halos)&#x1F538;
