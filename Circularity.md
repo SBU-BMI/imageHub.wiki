@@ -1,3 +1,6 @@
+### Type
+Group 2: Size and shape based features
+
 ### Definition
 A common shape factor is the circularity (or isoperimetric quotient), a function of the perimeter P and the area A.  The circularity of a circle is 1, and much less than one for a starfish footprint. (https://en.wikipedia.org/wiki/Shape_factor_(image_analysis_and_microscopy)#Circularity)
 
