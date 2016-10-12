@@ -2,8 +2,9 @@
 Group 2: Size and shape based features
 
 ### Definition
-PhysicalSize = mpp * mpp * NumberOfPixels
+Volume.
 
 ### Formula
+PhysicalSize = mpp * mpp * NumberOfPixels
 
 ### Code
