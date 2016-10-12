@@ -1,5 +1,5 @@
 ### Type
-shape
+Group 2: Size and shape based features
 
 ### Definition
 EquivalentPerimeter is the equivalent perimeter of the hypersphere of the same size than the label

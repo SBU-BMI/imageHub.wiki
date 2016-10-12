@@ -1,5 +1,5 @@
 ### Type
-shape
+Group 2: Size and shape based features
 
 ### Definition
 Elongation is the elongation of the shape, computed as the ratio of the largest principal moment by
