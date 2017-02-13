@@ -26,6 +26,7 @@ UP-POINTING TRIANGLE (&#x1F53A;): Informational, only.  Not a feature.
 <br>[Gemistocyte](https://github.com/SBU-BMI/imageHub/wiki/Gemistocyte)&#x1F538;
 <br>[Grooved](https://github.com/SBU-BMI/imageHub/wiki/Grooved)&#x1F538;
 <br>[Hyperchromasia](https://github.com/SBU-BMI/imageHub/wiki/Hyperchromasia)&#x1F538;
+<br>[Kurtosis](https://github.com/SBU-BMI/imageHub/wiki/Kurtosis)
 <br>[Major Axis](https://github.com/SBU-BMI/imageHub/wiki/MajorAxis)
 <br>[MeanB](https://github.com/SBU-BMI/imageHub/wiki/MeanB)
 <br>[MeanG](https://github.com/SBU-BMI/imageHub/wiki/MeanG)
