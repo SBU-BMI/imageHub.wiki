@@ -20,6 +20,7 @@ UP-POINTING TRIANGLE (&#x1F53A;): Informational, only.  Not a feature.
 <br>[EquivalentEllipsoidDiameter1](https://github.com/SBU-BMI/imageHub/wiki/EquivalentEllipsoidDiameter1)
 <br>[EquivalentSphericalPerimeter](https://github.com/SBU-BMI/imageHub/wiki/EquivalentSphericalPerimeter)
 <br>[EquivalentSphericalRadius](https://github.com/SBU-BMI/imageHub/wiki/EquivalentSphericalRadius)
+<br>[ExtentRatio](https://github.com/SBU-BMI/imageHub/wiki/ExtentRatio)
 <br>[FeretDiameter](https://github.com/SBU-BMI/imageHub/wiki/FeretDiameter) &#x1F53D;
 <br>[Flatness](https://github.com/SBU-BMI/imageHub/wiki/Flatness)
 <br>[Gemistocyte](https://github.com/SBU-BMI/imageHub/wiki/Gemistocyte)&#x1F538;
@@ -29,6 +30,7 @@ UP-POINTING TRIANGLE (&#x1F53A;): Informational, only.  Not a feature.
 <br>[MeanB](https://github.com/SBU-BMI/imageHub/wiki/MeanB)
 <br>[MeanG](https://github.com/SBU-BMI/imageHub/wiki/MeanG)
 <br>[MeanR](https://github.com/SBU-BMI/imageHub/wiki/MeanR)
+<br>[Minor Axis](https://github.com/SBU-BMI/imageHub/wiki/MinorAxis)
 <br>[Mitosis](https://github.com/SBU-BMI/imageHub/wiki/Mitosis)
 <br>[Multinucleation](https://github.com/SBU-BMI/imageHub/wiki/Multinucleation)&#x1F538;
 <br>[No nucleus](https://github.com/SBU-BMI/imageHub/wiki/No-nucleus)&#x1F538;
