@@ -13,6 +13,7 @@ UP-POINTING TRIANGLE (&#x1F53A;): Informational, only.  Not a feature.
 <br>[Area](https://github.com/SBU-BMI/imageHub/wiki/Area)
 <br>[Circularity](https://github.com/SBU-BMI/imageHub/wiki/Circularity)
 <br>[Clumped chromatin](https://github.com/SBU-BMI/imageHub/wiki/Clumped-chromatin)&#x1F538;
+<br>[Eccentricity](https://github.com/SBU-BMI/imageHub/wiki/Eccentricity)
 <br>[Elongation](https://github.com/SBU-BMI/imageHub/wiki/Elongation)
 <br>[EquivalentEllipsoidDiameter0](https://github.com/SBU-BMI/imageHub/wiki/EquivalentEllipsoidDiameter0)
 <br>[EquivalentEllipsoidDiameter1](https://github.com/SBU-BMI/imageHub/wiki/EquivalentEllipsoidDiameter1)
@@ -23,6 +24,7 @@ UP-POINTING TRIANGLE (&#x1F53A;): Informational, only.  Not a feature.
 <br>[Gemistocyte](https://github.com/SBU-BMI/imageHub/wiki/Gemistocyte)&#x1F538;
 <br>[Grooved](https://github.com/SBU-BMI/imageHub/wiki/Grooved)&#x1F538;
 <br>[Hyperchromasia](https://github.com/SBU-BMI/imageHub/wiki/Hyperchromasia)&#x1F538;
+<br>[Major Axis](https://github.com/SBU-BMI/imageHub/wiki/MajorAxis)
 <br>[MeanB](https://github.com/SBU-BMI/imageHub/wiki/MeanB)
 <br>[MeanG](https://github.com/SBU-BMI/imageHub/wiki/MeanG)
 <br>[MeanR](https://github.com/SBU-BMI/imageHub/wiki/MeanR)
