@@ -11,6 +11,7 @@ UP-POINTING TRIANGLE (&#x1F53A;): Informational, only.  Not a feature.
 ### Definitions:
 [Apoptosis](https://github.com/SBU-BMI/imageHub/wiki/Apoptosis)&#x1F538;
 <br>[Area](https://github.com/SBU-BMI/imageHub/wiki/Area)
+<br>[AreaInPixels](https://github.com/SBU-BMI/imageHub/wiki/AreaInPixels)
 <br>[Circularity](https://github.com/SBU-BMI/imageHub/wiki/Circularity)
 <br>[Clumped chromatin](https://github.com/SBU-BMI/imageHub/wiki/Clumped-chromatin)&#x1F538;
 <br>[Eccentricity](https://github.com/SBU-BMI/imageHub/wiki/Eccentricity)
