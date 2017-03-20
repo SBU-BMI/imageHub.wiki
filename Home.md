@@ -35,7 +35,7 @@ UP-POINTING TRIANGLE (&#x1F53A;): Informational, only.  Not a feature.
 <br>[Mitosis](https://github.com/SBU-BMI/imageHub/wiki/Mitosis)
 <br>[Multinucleation](https://github.com/SBU-BMI/imageHub/wiki/Multinucleation)&#x1F538;
 <br>[No nucleus](https://github.com/SBU-BMI/imageHub/wiki/No-nucleus)&#x1F538;
-<br>[nscale, includes Jun Kong's features](https://github.com/SBU-BMI/imageHub/wiki/nscale)
+<br>[nscale, includes Jun Kong's features](https://github.com/SBU-BMI/imageHub/wiki/nscale-Jun)
 <br>[Nucleoli](https://github.com/SBU-BMI/imageHub/wiki/Nucleoli)&#x1F538;
 <br>[NumberOfPixels](https://github.com/SBU-BMI/imageHub/wiki/NumberOfPixels)
 <br>[NumberOfPixelsOnBorder](https://github.com/SBU-BMI/imageHub/wiki/NumberOfPixelsOnBorder) &#x1F53A;
